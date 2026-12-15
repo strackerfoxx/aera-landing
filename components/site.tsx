@@ -192,7 +192,7 @@ export function FeatureGrid() {
           <motion.div
             {...fade}
             transition={{ duration: 0.6, delay: i * 0.04 }}
-            key={f.title}
+            key={`${f.title}-${i}`}
             className={`card p-6 transition hover:-translate-y-1 hover:shadow-glow ${isHighlight ? 'md:col-span-2 lg:col-span-2 border-blue-200 bg-blue-50/50 shadow-sm' : ''}`}
           >
             <div className={`mb-6 inline-flex rounded-xl ${isHighlight ? 'bg-blue-100' : 'bg-blue-50'} p-3`}>

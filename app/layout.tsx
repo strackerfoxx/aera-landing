@@ -38,6 +38,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
+      <head>
+        <meta name="business-profile-verification" content="_HEJ_GIAyusieVQx9m4Qd16bwWzJsZZa9T5GSe88idg" />
+      </head>
       <body className="min-h-screen font-sans antialiased">{children}</body>
     </html>
   );
